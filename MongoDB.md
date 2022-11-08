@@ -15,7 +15,7 @@ Tento soubor je nutně potřebný pro PHP, díky němu můžeme používat v PHP
 
 `require "./vendor/autoload.php";`
 
-Založení klienta - config["mono_db"] je definován v config souboru, až se bude přecházet na online, tak nemusíme alespoň přepisovat všechny databáze
+Založení klienta - config["mono_db"] je definován v config souboru, až se bude přecházet na online (stalo se ve verzi 1.0.2), tak nemusíme alespoň přepisovat všechny databáze
 
 `$client = new MongoDB\Client($config["mongo_db"]);` 
 
