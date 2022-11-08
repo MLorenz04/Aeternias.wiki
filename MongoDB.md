@@ -14,6 +14,11 @@ require "./vendor/autoload.php"; - Tento soubor je nutně potřebný pro PHP, d�
 
 `$client = new MongoDB\Client($config["mongo_db"]);` -> config["mono_db"] je definován v config souboru, až se bude přecházet na online, tak nemusíme alespoň přepisovat všechny databáze
 
+
+## Připojení do kolekce
+`$collection = $client->Aeternias->users;`
+Jednoduché připojení do kolekce. Aeternias je název databáze
+
 ## Insert dat
 
 `$collection->insertOne([
