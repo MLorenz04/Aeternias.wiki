@@ -9,6 +9,6 @@ Projekt je zcela free-to-use a i v budoucnu se bude co nejvíce snažit jím zů
 
 Odkaz: **Aeternias.cz**
 
-Momentální verze: **1.0.0**
+Momentální verze: **1.0.7**
 
 Vývojář: **Matyáš Lorenz**
