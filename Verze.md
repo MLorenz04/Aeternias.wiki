@@ -51,3 +51,8 @@
 - Datum update: 05.12.2022
 - Přidány Sweetalerty, pěkné vypsání error hlášek
 - Přidán Ajax, který dělá content dynamickým
+
+**1.1.2** - Update přihlašování
+- Datum update: 09.01.2023
+- Upravení přihlašování, aby bylo více objektové
+- Další update bude upravení redudentních sql příkazů
