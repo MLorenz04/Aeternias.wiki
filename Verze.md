@@ -56,3 +56,11 @@
 - Datum update: 09.01.2023
 - Upravení přihlašování, aby bylo více objektové
 - Další update bude upravení redudentních sql příkazů
+
+**1.1.3** - Struktura projektu
+- Datum update: 13.01.2023
+- Kompletní předělání struktury programu
+- Správné rozsložkování a rozdělení templatů
+- Oprava nefunkčních bugů
+- Více OOP + přidání Singletonu pro konfiguraci a databázi
+- Řešení redudentních SQL příkazů
