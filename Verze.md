@@ -64,3 +64,6 @@
 - Oprava nefunkčních bugů
 - Více OOP + přidání Singletonu pro konfiguraci a databázi
 - Řešení redudentních SQL příkazů
+**1.1.4** - Maximální počet světů
+- Datum: 15.01.2023
+- Přidán maximální počet světů, které si uživatel může vytvořit.
