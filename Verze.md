@@ -55,7 +55,7 @@
 **1.1.2** - Update přihlašování
 - Datum update: 09.01.2023
 - Upravení přihlašování, aby bylo více objektové
-- Další update bude upravení redudentních sql příkazů
+- Další update bude upravení redudantních sql příkazů
 
 **1.1.3** - Struktura projektu
 - Datum update: 13.01.2023
@@ -68,3 +68,13 @@
 **1.1.4** - Maximální počet světů
 - Datum: 15.01.2023
 - Přidán maximální počet světů, které si uživatel může vytvořit.
+
+## 1.2
+
+**1.2.0** - Bitvy
+- Přidání způsobu souboje a generování bitev
+- Přidání logování bitev
+- Přidány stránky na generování bitev, zobrazení výsledků
+- Zlepšení UX, nové chybové hlášky
+- Lepší OOP a využití nového složkovacího způsobu
+- Opraveno mnoho chyb
