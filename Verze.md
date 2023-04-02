@@ -93,5 +93,5 @@
 - Upravený vzhled
 - 
 
-** 1.2.3 ** - Restapi stránka
+**1.2.3** - Restapi stránka
 - Přidání nové stránky vysvětlující restapi
