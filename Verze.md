@@ -78,3 +78,20 @@
 - Zlepšení UX, nové chybové hlášky
 - Lepší OOP a využití nového složkovacího způsobu
 - Opraveno mnoho chyb
+
+**1.2.1** - Restapi
+- Přidáno kompletní restapi
+- Všechny požadavky na stránce kromě loginu nyní míří na restapi. Login kvůli ochraně zůstává bez api
+- Možnosti GET, POST, PUT a DELETE na:
+  - Uživatele
+  - Svět
+  - Pravomoce (Jestli ji uživatel má, nebo nemá + přidání a odebrání)
+  - Bojovníky
+
+**1.2.2** - CSS
+- Přidána responzivita
+- Upravený vzhled
+- 
+
+** 1.2.3 ** - Restapi stránka
+- Přidání nové stránky vysvětlující restapi
